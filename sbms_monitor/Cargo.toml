@@ -1,0 +1,13 @@
+[package]
+name = "sbms-monitor"
+version = "0.1.0"
+edition = "2024"
+description = "Linux GUI: the 80 cell voltages read through the Lithium Balance s-BMS BMCU RS232 diagnostic port"
+publish = false
+
+[dependencies]
+bridge-core = { version = "0.1.0", path = "../firmware/core" }
+clap = { version = "4.6.10", features = ["derive"] }
+eframe = "0.38.0"
+egui_plot = "0.39"
+serialport = "4.10.1"
